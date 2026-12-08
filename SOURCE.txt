@@ -1,0 +1,2 @@
+https://github.com/akshar2324/Expanse-Tracker/tree/30a3e66e91bc80a88d8bae3929f6f20f7f46e87d/docs
+MIT license in LICENSE.
